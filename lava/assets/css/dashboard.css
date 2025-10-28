@@ -1,0 +1,167 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Contenido principal */
+.content {
+    max-width: 800px;
+    width: 100%;
+}
+
+/* Título */
+.content h1 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #2C3E50;
+    text-align: center;
+}
+
+/* Card */
+.card {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* Formulario */
+form div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2C3E50;
+}
+input, select {
+    padding: 12px 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+input:focus, select:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 8px rgba(0,123,255,0.3);
+    outline: none;
+}
+
+/* Botón enviar */
+button[type="submit"] {
+    background-color: #007BFF;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button[type="submit"]:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Menú hamburguesa */
+.menu-toggle {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background-color: #007BFF;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 1000;
+    transition: 0.3s;
+}
+.menu-toggle:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .content {
+        padding: 20px;
+    }
+    .card {
+        padding: 20px;
+    }
+}
+.letra_bien{
+    transition: 0.8s;
+}
+.letra_bien:hover{
+    transform: scale(1.1);
+}
+/* menu hamburguesa*/
+.btn{
+    background-color: #0056b3;
+    padding: 13px 15px;
+    border-radius: 6px;
+    color: #fff;
+    border: none;
+    font-size:large;
+    font-weight: 600;
+    transition: 0.4s;
+}
+.btn:hover{
+    transform: scale(1.1);
+}
+
+
+.card{
+    font-size: large;
+}
+
+/*   */
+.menu {
+    padding: 20px 20px;
+    background-color: #0056b3;
+    border-color: #333;
+    margin-bottom: 10px;
+    border-radius: 6px; /* espacio debajo */
+}
+
+.empleados {
+    padding: 20px 20px;
+    background-color: #0056b3;
+    border-color: #333;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.servicios {
+    padding: 20px 20px;
+    background-color: #0056b3;
+    border-color: #333;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+.btn_cerrar{
+    background-color: #007BFF;
+    padding: 12px 20px;
+}

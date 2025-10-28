@@ -1,0 +1,66 @@
+/* Cards Productos */
+.card-product {
+    border: none;
+    border-radius: 18px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    background: #fff;
+    padding: 15px;
+}
+
+.card-product:hover {
+    transform: translateY(1.1);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card-product img {
+ 
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 0 auto 15px auto;
+}
+
+.card-product .card-body h5 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card-product .card-body p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.card-product .btn-primary {
+    background-color: #007bff;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.card-product .btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Asegurar que todas las cards tengan el mismo alto */
+.card-product {
+    border: none;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    background: #fff;
+    padding: 15px;
+    
+    /* Nuevo: tamaño fijo */
+    height: 450px; /* ajusta este valor a lo que te guste */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* mantiene el contenido ordenado dentro */
+}
+
+
+
